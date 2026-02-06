@@ -1,0 +1,8 @@
+.env
+```
+DATABASE_URL=postgresql+asyncpg://usr:pwd@localhost:5432/db
+SECRET_KEY=
+ALGORITHM=HS256
+ACCESS_EXPIRE_MIN=15
+REFRESH_EXPIRE_DAYS=7
+```
